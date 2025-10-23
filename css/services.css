@@ -1,0 +1,166 @@
+.services {
+    background: var(--color-gray-100);
+    text-align: center;
+    padding-block: 64px;
+
+    .container_services {
+        /* flex */
+        display: flex;
+        gap: 48px;
+        flex-direction: column;
+
+        .contente_title {
+            display: flex;
+            gap: 16px;
+            flex-direction: column;
+
+            .title {
+                font-size: 2rem;
+                line-height: 38px;
+                font-weight: 300;
+                letter-spacing: -0.5px;
+                color: var(--color-blue-950);
+            }
+
+            .description_services {
+                font-size: 0.875rem;
+                line-height: 16px;
+                font-weight: 400;
+                color: var(--color-gray-600);
+            }
+        }
+
+        .content_list {
+            display: flex;
+            gap: 32px;
+            flex-direction: column;
+
+            .content_services {
+                display: flex;
+                gap: 40px;
+                align-items: center;
+                flex-direction: column;
+
+                .description_service {
+                    display: flex;
+                    gap: 24px;
+                    flex-direction: column;
+
+                    .title_content {
+                        font-size: 1.5rem;
+                        line-height: 28px;
+                        font-weight: 300;
+                        color: var(--color-blue-950);
+                    }
+
+                    .description {
+                        display: -webkit-box;
+                        font-size: 0.875rem;
+                        font-weight: 400;
+                        line-height: 16px;
+                        line-clamp: 4;
+                        overflow: hidden;
+                        text-overflow: ellipsis;
+                        color: var(--color-gray-600);
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (width >=48rem) {
+    .services {
+        padding-block: 80px;
+
+        .container_services {
+            gap: 72px;
+
+            .contente_title {
+                padding-inline: 45px;
+                /* flex */
+                gap: 32px;
+
+                .title {
+                    font-size: 2.5rem;
+                    line-height: 48px;
+                }
+
+                .description_services {
+                    font-size: 1.125rem;
+                    line-height: 28px;
+                }
+            }
+
+            .content_list {
+                display: grid;
+                gap: 64px 56px;
+                grid-template-columns: repeat(2, 1fr);
+
+                .content_services {
+                    .description_service {
+                        .description {
+                            font-size: 1rem;
+                            line-height: 28px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (width >=64rem) {
+    .services {
+        .container_services {
+            .contente_title {
+                padding-inline: 0;
+                text-align: left;
+            }
+
+            .content_list {
+                grid-template-columns: repeat(2, 1fr);
+
+                .content_services {
+                    align-items: start;
+
+                    .description_service {
+                        text-align: left;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (width >=90rem) {
+    .services {
+        .contente_title {
+            width: 635px;
+        }
+
+        .container_services {
+            .content_list {
+                width: 100%;
+                gap: 32px;
+                grid-template-columns: repeat(4, 255px);
+
+                .content_services {
+                    .description_services {
+                        padding-bottom: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (width >=120rem) {
+    .services {
+        .container_services {
+            .content_list {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    }
+}

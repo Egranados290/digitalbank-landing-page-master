@@ -1,0 +1,25 @@
+.wrapper {
+    padding-inline: 24px;
+}
+
+@media (width >=48rem) {
+    .wrapper {
+        padding-inline: 80px;
+    }
+}
+
+@media (width >=90rem) {
+    .wrapper {
+        padding-inline: 0;
+        max-width: 69.75rem;
+        margin: auto;
+    }
+}
+
+@media (width >=120rem) {
+    .wrapper {
+        padding-inline: 0;
+        max-width: 85rem;
+        margin: auto;
+    }
+}

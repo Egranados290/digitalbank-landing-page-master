@@ -1,0 +1,15 @@
+.btn_request {
+    color: var(--color-white);
+    line-height: 28px;
+    width: 160px;
+    padding: 8px 0;
+    border-radius: 22px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    background: var(--gradient-1);
+
+    &:hover {
+        cursor: pointer;
+        opacity: .6;
+    }
+}

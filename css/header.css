@@ -1,0 +1,93 @@
+header {
+    position: relative;
+    z-index: 2;
+    padding-block: 21px;
+    background: var(--color-white);
+
+    .container_header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .logo_menu {
+            .nav_menu {
+                display: none;
+            }
+        }
+
+        .btn_request {
+            display: none;
+        }
+    }
+}
+
+
+@media (width >=64rem) {
+    header {
+        padding-block: 18px;
+
+        .container_header {
+
+            .logo_menu {
+                position: relative;
+                width: calc(725px - 225px);
+                /* flex */
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .nav_menu {
+                    position: relative;
+                    /* flex */
+                    display: flex;
+                    gap: 16px;
+                    align-items: center;
+
+                    a {
+                        position: relative;
+                        font-size: 0.875rem;
+                        line-height: 115%;
+                        font-weight: 400;
+                        color: var(--color-gray-600);
+
+                        &:hover {
+                            color: var(--color-blue-950) !important;
+
+                            &::before {
+                                position: absolute;
+                                content: '';
+                                width: 100%;
+                                bottom: -31px;
+                                height: 4px;
+                                background: var(--gradient-1);
+                            }
+                        }
+                    }
+                }
+            }
+
+            .btn_request {
+                display: block;
+            }
+
+            .btn_menu {
+                display: none;
+            }
+        }
+    }
+}
+
+@media (width >=90rem) {
+    header {
+        .container_header {
+            .logo_menu {
+                width: 725px !important;
+
+                .nav_menu {
+                    gap: 32px !important;
+                }
+            }
+        }
+    }
+
+}

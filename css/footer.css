@@ -1,0 +1,117 @@
+footer {
+    padding-block: 56px;
+    background: var(--color-blue-950);
+
+    .container_footer {
+
+        .content_footer {
+            width: 164px;
+            margin: auto;
+            /* flex */
+            display: flex;
+            gap: 32px;
+            align-items: center;
+            flex-direction: column;
+
+            .logo_social {
+                /* flex */
+                display: flex;
+                gap: 32px;
+                flex-direction: column;
+
+                img {
+                    width: 153px;
+                    margin: auto
+                }
+
+                .social {
+                    display: flex;
+                    gap: 16px;
+                    height: 24px;
+                    align-items: center;
+                    justify-content: space-between;
+                }
+            }
+
+            .menu_footer {
+                width: 100%;
+                /* flex */
+                display: flex;
+                gap: 16px;
+                align-items: center;
+                flex-direction: column;
+
+                a {
+                    width: 100%;
+                    text-align: center;
+                    font-weight: 400;
+                    line-height: 16px;
+                    font-size: 0.875rem;
+                    color: var(--color-white);
+                }
+            }
+        }
+
+        .derechos {
+            padding-top: 32px;
+            width: 100%;
+            /* flex */
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-direction: column;
+
+            .derechos_reservados {
+                font-size: 0.875rem;
+                font-weight: 300;
+                line-height: 16px;
+                opacity: .5;
+                color: var(--color-white);
+            }
+        }
+    }
+}
+
+@media (width >=64rem) {
+    footer {
+        .container_footer {
+            width: 100%;
+            /* flex */
+            display: flex;
+            align-items: center;
+
+            .content_footer {
+                width: 636px;
+                gap: 120px;
+                flex-direction: row;
+                justify-content: space-between;
+
+                .logo_social {
+                    .social {
+                        width: 164px;
+                    }
+                }
+
+                .menu_footer {
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+
+                    a {
+                        &:hover {
+                            background: var(--gradient-1);
+                            -webkit-background-clip: text;
+                            -webkit-text-fill-color: transparent;
+                        }
+                    }
+                }
+            }
+
+            .derechos {
+                width: 45%;
+                padding: 0;
+                /* flex */
+                align-items: end;
+            }
+        }
+    }
+}

@@ -1,0 +1,42 @@
+.modal_menu {
+    position: absolute;
+    display: none;
+    padding-block: 90px;
+    top: 0;
+    z-index: 1;
+    width: 100vw;
+    height: 100vh;
+    background: var(--gradient-2);
+
+    .container_modal {
+        position: relative;
+        padding: 31px 102.1px;
+        border-radius: 4px;
+        background: var(--color-white);
+
+        .nav_menu {
+            width: 100%;
+            /* flex */
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-direction: column;
+
+            a {
+                width: 100%;
+                text-align: center;
+                font-weight: 400;
+                font-size: 1.125rem;
+                line-height: 28px;
+                letter-spacing: -0.25px;
+                color: var(--color-blue-950);
+            }
+        }
+    }
+}
+
+@media (width >=64rem) {
+    .modal_menu {
+        display: none !important;
+    }
+}
